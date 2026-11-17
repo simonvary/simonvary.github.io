@@ -67,6 +67,28 @@ body {
   margin-top: 1.8em;
 }
 
+.news-alert {
+  background: #fff8e1;
+  border-left: 4px solid #f0a500;
+  border-radius: 4px;
+  padding: 10px 16px;
+  margin: 16px 0;
+  font-size: .97em;
+}
+
+.news-alert h2 {
+  margin: 0 0 .65em;
+  font-size: 1em;
+}
+
+.news-alert ul {
+  margin-bottom: 0;
+}
+
+.news-alert li + li {
+  margin-top: .8em;
+}
+
 @media screen and (max-width: 960px) {
   .masthead {
     padding-bottom: 28px;
